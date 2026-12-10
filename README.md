@@ -3,6 +3,7 @@
 [![MCP Endpoint Live](https://img.shields.io/badge/MCP-Streamable%20HTTP%20Live-10b981)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/en/jp-api)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1.0-3b82f6)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/api/v1/jp/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Japan Gov & e-Gov Law MCP connector](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp)
 
 A hosted **Streamable HTTP Model Context Protocol (MCP)** server and REST API giving AI agents (Claude, ChatGPT, Cursor, Codex, custom agents) deterministic, primary-source access to:
 
@@ -64,6 +65,13 @@ curl -sS -X POST "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp" \
 | `simulate_jp_shakai_hoken_36_2027` | Japan Pension Service (Effective 2027-10-01) | Multi-worker 47-prefecture employer welfare cost simulator & 3-scenario comparison. |
 
 ---
+
+
+## Rate Limits & Commercial Pro API Key (Instant Automated Issuance)
+
+- **Free Tier**: 25 live MCP/REST tool calls per day per IP (Discovery endpoints `initialize`, `tools/list`, `/.well-known/*`, and `/openapi.json` are always unlimited).
+- **Commercial Unlimited Pro API Key (`¥4,980 JPY / year` · ~$32 USD)**: [Purchase via Stripe](https://buy.stripe.com/5kQ14oeWreZIf4t6Kpf7i07) — your signed `sc_pro_...` API key is automatically issued immediately on `/thanks`. Pass it via `Authorization: Bearer <key>` or `X-API-Key: <key>`.
+- **Glama Live Inspector & Score**: [Browse tools & test online on Glama](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp)
 
 ## Need 100% Offline Payroll Privacy (0 Bytes Sent to Cloud)?
 

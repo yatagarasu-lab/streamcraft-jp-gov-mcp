@@ -1,0 +1,18 @@
+name: Verify MCP Server Live Contract
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '0 2 * * 1'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate server.json and live MCP tools/list
+        run: |
+          python3 -c 'import json; d=json.load(open("server.json")); assert len(d["remotes"])==1'
+          python3 examples/python_mcp_client.py

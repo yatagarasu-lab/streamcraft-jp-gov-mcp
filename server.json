@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yatagarasu-lab/streamcraft-jp-gov-mcp",
+  "description": "Live Japanese government subsidies (jGrants/KKJ), Digital Agency e-Gov Law API v2 statute & clause search, and deterministic 2027 Japanese labor compliance MCP server.",
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp"
+    }
+  ]
+}

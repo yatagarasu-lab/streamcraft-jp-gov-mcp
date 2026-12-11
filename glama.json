@@ -1,6 +1,4 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": [
-    "yatagarasu-lab"
-  ]
+  "maintainers": ["yatagarasu-lab"]
 }

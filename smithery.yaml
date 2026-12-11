@@ -1,0 +1,9 @@
+startCommand:
+  type: http
+  url: https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        description: Optional Pro API key (X-API-Key) for unlimited requests. Free tier requires no key.

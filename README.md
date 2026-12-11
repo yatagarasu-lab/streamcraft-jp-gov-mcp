@@ -12,6 +12,7 @@ A hosted **Streamable HTTP Model Context Protocol (MCP)** server and REST API gi
 3. **Digital Agency e-Gov Law API v2 Full-Text Clause Search (`search_japan_law_clauses_egov`)** — Live keyword search across statutory provisions with HTML-stripped excerpts.
 4. **Japan Jan 1, 2027 Freelance / Solo Contractor Work Injury Report Checker (`check_jp_freelance_injury_report_2027`)** — Deterministic eligibility check under Japan's amended Industrial Safety and Health Act + 13-item electronic filing checklist.
 5. **Japan Oct 1, 2027 Social Insurance 36+ Employees Expansion Simulator (`simulate_jp_shakai_hoken_36_2027`)** — Multi-worker cost simulator covering all **47 Japanese prefectures** (2026 Kyokai Kenpo approx. rates + age 40-64 nursing-care add-on), with the JPY 88,000/month wage floor removal (Oct 2026) already reflected, 3-scenario management comparison (including Career Up Grant offset), and Japanese employee notice draft.
+6. **Japan Apr 1, 2027 Ikusei-Shuro (育成就労制度) Transfer & Readiness Checker (`check_jp_ikusei_shuro_2027`)** — Deterministic check of voluntary transfer eligibility (1-year / 2-year sector restrictions, basic skill test, Japanese A1/A2 level, unavoidable circumstances) + 10-item employer & supervising-org readiness checklist.
 
 > **Open Beta (`$0` / No API Key Required)** — Connect immediately via Streamable HTTP MCP or OpenAPI 3.1.
 

@@ -63,6 +63,7 @@ curl -sS -X POST "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp" \
 | `search_japan_law_clauses_egov` | Digital Agency e-Gov Law API v2 | Live full-text keyword search across official statutory clauses. |
 | `check_jp_freelance_injury_report_2027` | MHLW (Effective 2027-01-01) | Check reporting duty for solo contractors / freelancers working at the same site as employees + 13-item checklist. |
 | `simulate_jp_shakai_hoken_36_2027` | Japan Pension Service (Effective 2027-10-01) | Multi-worker 47-prefecture employer welfare cost simulator & 3-scenario comparison. |
+| `check_jp_ikusei_shuro_2027` | Immigration Services Agency (Effective 2027-04-01) | Check Apr 2027 Ikusei-Shuro transfer eligibility (1-2 yr sector restriction & Japanese level) + 10-item readiness checklist. |
 
 ---
 
@@ -75,7 +76,7 @@ curl -sS -X POST "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp" \
 
 ## Need 100% Offline Payroll Privacy (0 Bytes Sent to Cloud)?
 
-For Japanese SMBs and HR teams who cannot paste real employee names/wages into cloud LLMs, a standalone **100% Offline Single-HTML Pro Workbench** (unlimited CSV bulk import, A4 management meeting printouts, 0 network requests) is available on the [Workbench Portal](https://fortune-linebot-rrwjs5trvq-an.a.run.app/jp-api).
+For Japanese SMBs and HR teams who cannot paste real employee names/wages into cloud LLMs, a standalone **100% Offline Single-HTML Pro Workbench** (unlimited CSV bulk import, A4 management meeting printouts, 0 network requests) is available on the [Workbench Portal](https://fortune-linebot-rrwjs5trvq-an.a.run.app/jp-api) with dedicated Japanese 2027 compliance desks: [Jan 2027 Freelance Injury](https://fortune-linebot-rrwjs5trvq-an.a.run.app/freelance-saigai-2027) · [Apr 2027 Ikusei-Shuro](https://fortune-linebot-rrwjs5trvq-an.a.run.app/ikusei-shuro-2027) · [Oct 2027 Social Insurance 36+](https://fortune-linebot-rrwjs5trvq-an.a.run.app/shakai-hoken-2027-36).
 
 ## Disclaimer
 All legal and social-insurance calculations are informational decision-support tools. Final filings and statutory determinations should always be verified with competent Japanese labor offices, pension offices, or licensed professionals (Sharoushi / Gyoseishoshi).

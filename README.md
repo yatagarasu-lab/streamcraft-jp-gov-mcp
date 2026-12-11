@@ -3,6 +3,7 @@
 [![MCP Endpoint Live](https://img.shields.io/badge/MCP-Streamable%20HTTP%20Live-10b981)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/en/jp-api)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1.0-3b82f6)](https://fortune-linebot-rrwjs5trvq-an.a.run.app/api/v1/jp/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![yatagarasu-lab/streamcraft-jp-gov-mcp MCP server](https://glama.ai/mcp/servers/yatagarasu-lab/streamcraft-jp-gov-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yatagarasu-lab/streamcraft-jp-gov-mcp)
 [![Japan Gov & e-Gov Law MCP connector](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.yatagarasu-lab/streamcraft-jp-gov-mcp)
 
 A hosted **Streamable HTTP Model Context Protocol (MCP)** server and REST API giving AI agents (Claude, ChatGPT, Cursor, Codex, custom agents) deterministic, primary-source access to:
